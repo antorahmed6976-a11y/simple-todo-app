@@ -1,0 +1,90 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f5f5;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.todo-container{
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+}
+
+h1{
+  text-align: center;
+  margin-top: 0;
+}
+
+.todo-input-group{
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+#todoInput{
+  flex: 1;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+#addTodoBtn{
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: none;
+  background-color: #1a237e;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#addTodoBtn:hover{
+  background-color: #303f9f;
+}
+
+#todoList{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#todoList li{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.delete-btn{
+  border: none;
+  background-color: #e53935;
+  color: white;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover{
+  background-color: #c62828;
+}
+
+#message{
+  font-size: 13px;
+  color: #e53935;
+  margin-top: 6px;
+}
